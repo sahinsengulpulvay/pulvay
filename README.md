@@ -1,9 +1,10 @@
+<div align="center">
+  <a href="https://pulvay.com">
+    <img src="./pulvay-banner.png" width="100%" alt="Pulvay">
+  </a>
+</div>
 
 <div align="center">
-
-# PULVAY
-
-### Find Your Team. Connect. Play Together.
 
 **Social Gaming & Team Finding Platform**
 
@@ -42,7 +43,17 @@ player discovery, team formation, and social gaming experiences.
 | User Profiles | Personalized gaming identities |
 
 ---
+## Platform Preview
 
+### Web Application
+
+[![Pulvay Web Application](./pulvay-web.jpg)](https://pulvay.com)
+
+### Windows Application
+
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-0078D4?style=for-the-badge&logo=microsoftstore)](https://apps.microsoft.com/detail/9NJPC7TSB03F)
+
+---
 ## Technology Stack
 
 <div align="center">
@@ -56,6 +67,19 @@ player discovery, team formation, and social gaming experiences.
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss)
 ![Linux](https://img.shields.io/badge/Linux-252A32?style=for-the-badge&logo=linux)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+</div>
+
+---
+
+## GitHub Repository Statistics
+
+<div align="center">
+
+![Stars](https://img.shields.io/github/stars/sahinsengulpulvay/pulvay?style=for-the-badge&color=FF6B00)
+![Forks](https://img.shields.io/github/forks/sahinsengulpulvay/pulvay?style=for-the-badge&color=FF6B00)
+![Last Commit](https://img.shields.io/github/last-commit/sahinsengulpulvay/pulvay?style=for-the-badge&color=252A32)
+![Issues](https://img.shields.io/github/issues/sahinsengulpulvay/pulvay?style=for-the-badge&color=252A32)
 
 </div>
 
